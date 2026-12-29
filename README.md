@@ -47,7 +47,7 @@ The system successfully demonstrated independent control of all six servo motors
 
 ## Demonstration
 
-[Watch the demonstration video]
+[Watch the demonstration video] [here](https://github.com/thopicul/esp32-robotic-arm-controller/tree/e24081110cab060a650b285b2801f8ff340c425e/videos)
 
 ## Project Context
 
