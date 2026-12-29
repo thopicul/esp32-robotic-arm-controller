@@ -47,7 +47,7 @@ The system successfully demonstrated independent control of all six servo motors
 
 ## Demonstration
 
-[Watch the demonstration video](INSERT_VIDEO_LINK)
+[Watch the demonstration video]
 
 ## Project Context
 
